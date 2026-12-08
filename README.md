@@ -15,7 +15,7 @@
 </h1>
 
 ### Hi there, my name is Egg883 <img src="https://github.com/JayantGoel001/JayantGoel001/blob/master/GIF/Hi.gif" width="24px" style="max-width:100%;">
-#### I'm a 19 years old programmer from The United Kingdom.</br> I started programming in January 2020, I code sometimes My main language is [python](https://python.org).
+#### I'm a 22 years old programmer from The United Kingdom.</br> I started programming in January 2020, I code sometimes My main language is [python](https://python.org).
 
 <h2><strong> Languages -->  </strong></h2>
 
@@ -39,8 +39,8 @@
 </center>
 
 # 🖥️ Specs
-- CPU: AMD Ryzen 7 5700X 8 Core Processor
-- GPU: Geforce RTX 3060 (12GB)
-- RAM: 32GB DDR4 (3600MHz)
-- Storage: 1TB SSD 860 QVO + 1TB HDD
-- Mother Board: MSI B550 TOMAHAWK
+- CPU: AMD Ryzen 7 7700X3D 8 Core Processor
+- GPU: Geforce RTX 5080 (16GB)
+- RAM: 32GB DDR5 (6000MHz)
+- Storage: 1TB SSD 860 QVO + 1TB HDD + 1TB M.2 Samsung 990. +4TB HDD
+- Mother Board: Gigabyte Aorus X870 Elite Wifi7
